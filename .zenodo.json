@@ -1,0 +1,19 @@
+{
+  "title": "Is the Alarm Real, and Which Comes First? Code and results on cryptographic misuse detection and post-quantum repair order",
+  "description": "Python scripts and results for a mathematical study of how far an alarm from a cryptographic misuse detector can be trusted, and in what order findings should be repaired before the arrival of a quantum computer. Includes numerical checks of each proposition, calculations from published benchmark results and a simulation of ordering rules.",
+  "upload_type": "software",
+  "creators": [
+    { "name": "Kassahun, Leul A.", "affiliation": "Independent Researcher" }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "cryptographic API misuse",
+    "static analysis",
+    "large language models",
+    "base rate",
+    "post-quantum cryptography",
+    "harvest now decrypt later",
+    "scheduling"
+  ]
+}

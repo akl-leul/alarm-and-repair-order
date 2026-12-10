@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Is the Alarm Real, and Which Comes First? Code and results on cryptographic misuse detection and post-quantum repair order"
+type: software
+authors:
+  - family-names: Kassahun
+    given-names: Leul A.
+license: MIT
+version: 1.0.0

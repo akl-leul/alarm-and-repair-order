@@ -1,0 +1,10 @@
+PASS P1 precision formula matches simulation  largest difference 0.0014
+PASS P1 corollary on the largest tolerable false positive rate  0 counterexamples
+PASS P2 cost threshold agrees with direct cost comparison  0 counterexamples
+PASS P3 majority accuracy tends to Pr(Q > 1/2)  accuracy [0.748, 0.7736, 0.7894, 0.7979, 0.8, 0.8], limit 0.80
+PASS P5 some optimal order respects all dominance pairs (equal effort)  2164 pairs in 300 instances, 0 violations
+PASS P6 ratio order optimal for divisible work with a common lifetime  0 violations in 300 instances
+PASS counterexample: higher ratio first is not optimal  ratios 1.050 > 1.000, loss 9.525 (ratio order) vs 8.725
+PASS P4 exchange formula equals the difference of the two losses  0 mismatches
+
+8 of 8 checks passed
